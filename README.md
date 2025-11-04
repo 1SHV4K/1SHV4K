@@ -69,10 +69,5 @@
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=1SHV4K&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
----
 
 ⭐ **Thanks for visit!** Feel free to connect and collaborate 😊
